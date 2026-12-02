@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lembar Jawaban - Proyek Smart Voucher</title>
+    <link rel="stylesheet" href="lkpd.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">Teaching Factory (TeFa) - TKJ</span>
+            <h1>Lembar Jawaban Proyek: SMART VOUCHER</h1>
+            <p class="subtitle">Membangun Sistem Kasir Mini ISP Sekolah Berbasis JavaScript</p>
+            
+            <!-- TEMPAT MEMASUKKAN HYPERLINK APLIKASI SMART VOUCHER -->
+            <div class="cta-box">
+                <a href="https://rahmarohimahh27-lang.github.io/smart-voucher-/" target="_blank" class="btn-app">
+                     Buka Aplikasi Smart Voucher
+                </a>
+                <p class="link-note">*Klik tombol di atas untuk membuka prototipe aplikasi kasir (Pastikan link sudah diperbarui)</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- IDENTITAS SISWA -->
+        <section class="card identitas-section">
+            <h2>Identitas Programmer</h2>
+            <div class="identitas-grid">
+                <div class="info-item">
+                    <span class="label">Nama Lengkap:</span>
+                    <span class="value" contenteditable="true">Rahma Rohimah</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Kelas:</span>
+                    <span class="value" contenteditable="true">x pplg 1</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Tanggal Pengerjaan:</span>
+                    <span class="value" contenteditable="true">2 desember 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 8: SKENARIO PENGUJIAN -->
+        <section class="card">
+            <h2>1. Hasil Skenario Pengujian (Bagian 8)</h2>
+            <p class="section-desc">Pengujian menggunakan rumus: <strong>Diskon 5%</strong> dan <strong>Biaya Administrasi Rp1.000</strong>.</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kasus</th>
+                            <th>Harga & Jumlah</th>
+                            <th>Subtotal</th>
+                            <th>Diskon (5%)</th>
+                            <th>Total Bayar (+Admin)</th>
+                            <th>Pembayaran</th>
+                            <th>Kembalian</th>
+                            <th>Lulus?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>A</strong></td>
+                            <td>Rp2.000 × 5</td>
+                            <td>Rp10.000</td>
+                            <td>Rp500</td>
+                            <td>Rp10.500</td>
+                            <td>Rp20.000</td>
+                            <td>Rp9.500</td>
+                            <td><span class="status-pass">Lulus</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>B</strong></td>
+                            <td>Rp10.000 × 3</td>
+                            <td>Rp30.000</td>
+                            <td>Rp1.500</td>
+                            <td>Rp29.500</td>
+                            <td>Rp50.000</td>
+                            <td>Rp20.500</td>
+                            <td><span class="status-pass">Lulus</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>C</strong></td>
+                            <td>Rp25.000 × 2</td>
+                            <td>Rp50.000</td>
+                            <td>Rp2.500</td>
+                            <td>Rp48.500</td>
+                            <td>Rp60.000</td>
+                            <td>Rp11.500</td>
+                            <td><span class="status-pass">Lulus</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>D</strong></td>
+                            <td>Rp75.000 × 1</td>
+                            <td>Rp75.000</td>
+                            <td>Rp3.750</td>
+                            <td>Rp72.250</td>
+                            <td>Rp100.000</td>
+                            <td>Rp27.750</td>
+                            <td><span class="status-pass">Lulus</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            <p class="input-box">BUKTI KASUS A</div>
+                <img src="images/ss1.png" width="70%" alt="Bukti Kasus A">
+                <p class="input-box">BUKTI KASUS B</p>
+                <img src="images/ss2.png" width="70%" alt="Bukti Kasus B">
+                <p class="input-box">BUKTI KASUS C</p>
+                <img src="images/ss3.png" width="70%" alt="Bukti Kasus C">
+                <p class="input-box">BUKTI KASUS D</p>
+                <img src="images/ss4.png" width="70%" alt="Bukti Kasus D">
+            </div>
+        </section>
+
+        <!-- BAGIAN 10: PERTANYAAN REFLEKSI & WAWANCARA -->
+        <section class="card">
+            <h2>2. Jawaban Pertanyaan Refleksi dan Wawancara (Bagian 10)</h2>
+            <p class="section-desc">Klik pada kotak jawaban di bawah masing-masing soal untuk menulis atau mengedit jawabanmu.</p>
+
+            <div class="qa-list">
+                <div class="qa-item">
+                    <h3>1. Mengapa harga voucher sebaiknya menggunakan tipe data number, bukan string?</h3>
+                    <div class="answer-box" contenteditable="true">Karena tipe data number memungkinkan kita melakukan operasi perhitungan matematika secara akurat (seperti perkalian jumlah beli dan pengurangan diskon). Jika menggunakan string, operator + akan menggabungkan teks alih-alih menjumlahkannya.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>2. Apa perbedaan let, const, dan var?</h3>
+                    <div class="answer-box" contenteditable="true"><strong>const</strong> digunakan untuk nilai tetap yang tidak bisa diubah (seperti biaya admin). <strong>let</strong> digunakan untuk variabel yang nilainya bisa berubah dan memiliki cakupan blok (block-scope). <strong>var</strong> adalah cara lama yang memiliki cakupan fungsi (function-scope) dan rentan bug jika dideklarasikan ulang.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>3. Apa yang terjadi jika hasil prompt() langsung dikalikan tanpa konversi tipe data?</h3>
+                    <div class="answer-box" contenteditable="true">JavaScript akan mencoba melakukan konversi otomatis (type coercion). Jika isinya berupa angka valid, perkalian tetap berjalan, namun jika bercampur huruf/spasi yang salah akan menghasilkan <strong>NaN</strong> (Not a Number). Selain itu, jika nanti menggunakan operator +, hasilnya akan kacau karena masih dianggap string.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>4. Mengapa trim() berguna untuk mengolah nama pelanggan?</h3>
+                    <div class="answer-box" contenteditable="true">Method trim() berguna untuk menghapus spasi berlebih di awal dan akhir teks yang tidak sengaja diketik oleh pengguna, sehingga tampilan nama di struk lebih rapi dan perhitungan jumlah karakter (length) menjadi akurat.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>5. Apa perbedaan toUpperCase() dan toLowerCase()?</h3>
+                    <div class="answer-box" contenteditable="true"><strong>toUpperCase()</strong> mengubah seluruh huruf dalam string menjadi huruf kapital (besar), sedangkan <strong>toLowerCase()</strong> mengubah seluruh huruf dalam string menjadi huruf kecil.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>6. Bagaimana menghitung diskon 5% menggunakan JavaScript?</h3>
+                    <div class="answer-box" contenteditable="true">Dengan mengalikan subtotal dengan 0.05 atau (5 / 100), contohnya: <code>let diskon = subtotal * 0.05;</code></div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>7. Apa perbedaan operator + untuk string dan number?</h3>
+                    <div class="answer-box" contenteditable="true">Pada tipe data <strong>number</strong>, operator + berfungsi untuk menjumlahkan nilai secara matematis. Pada tipe data <strong>string</strong>, operator + berfungsi untuk menggabungkan dua atau lebih teks (concatenation).</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>8. Mengapa kode JavaScript sebaiknya dipisahkan ke file eksternal?</h3>
+                    <div class="answer-box" contenteditable="true">Agar struktur kode lebih rapi, mudah dibaca, mudah dikelola saat mencari kesalahan (debugging), dan memisahkan antara kerangka tampilan (HTML), desain (CSS), dan logika program (JS).</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>9. Apa fungsi console.log() dalam proses debugging?</h3>
+                    <div class="answer-box" contenteditable="true">Berfungsi untuk menampilkan nilai variabel, hasil perhitungan sementara, atau mengecek tipe data di konsol browser tanpa mengganggu tampilan antarmuka pengguna, sehingga memudahkan pelacakan letak kesalahan kode.</div>
+                </div>
+
+                <div class="qa-item">
+                    <h3>10. Jika jumlah voucher berubah dari 3 menjadi 10, bagian mana dari program yang harus berubah?</h3>
+                    <div class="answer-box" contenteditable="true">Hanya nilai pada variabel <strong>jumlah voucher</strong> (atau input dari pengguna) yang berubah. Rumus subtotal, diskon, dan total pembayaran tidak perlu diubah karena sudah dihitung secara otomatis oleh JavaScript.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 12: CHECKLIST PENGUMPULAN -->
+        <section class="card">
+            <h2>3. Checklist Kelengkapan Berkas (Bagian 12)</h2>
+            <ul class="checklist">
+                <li><input type="checkbox" checked> Folder proyek <code>smart-voucher</code> sudah tersusun rapi</li>
+                <li><input type="checkbox" checked> File terpisah: <code>index.html</code>, <code>style.css</code>, dan <code>script.js</code></li>
+                <li><input type="checkbox"> Screenshot tampilan aplikasi</li>
+                <li><input type="checkbox"> Screenshot hasil perhitungan di console</li>
+                <li><input type="checkbox"> Screenshot empat skenario pengujian (Kasus A - D)</li>
+                <li><input type="checkbox"> Siap menjelaskan minimal 5 bagian kode paling penting saat wawancara</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyek JavaScript Smart Voucher &bull; Teaching Factory TKJ</p>
+    </footer>
+
+</body>
+</html>
